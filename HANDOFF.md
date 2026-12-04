@@ -1,5 +1,7 @@
 # caddy-frp
 
+> mux 설계로 대체됨 (`~/t/feature-ns/feature-ns-mux.md`). 더 이상 진행하지 않는다.
+
 ## 목표
 
 Caddy가 k8s Service로 보내던 트래픽을, 개발자가 로컬 서버를 frp 터널로 노출한 동안에만 그 로컬 서버로 보낸다.
